@@ -2,17 +2,23 @@
 
 This [LastFM](https://lastfm.com) API middleware written in TS allows you to make typed and safe API calls to the [LastFM API](https://www.last.fm/fr/api).
 
-
 ## TODOs
 
-- USER methods [x]
-- ARTIST methods []
-- ALBUM methods []
-- AUTH methods []
-- CHART methods []
-- GEO methods []
-- TAG methods []
-- TRACK methods []
+* [x] USER methods
+
+* [ ] ARTIST methods
+
+* [ ] ALBUM methods
+
+* [ ] AUTH methods
+
+* [ ] CHART methods
+
+* [ ] GEO methods
+
+* [ ] TAG methods
+
+* [ ] TRACK methods
 
 ## Methods
 
